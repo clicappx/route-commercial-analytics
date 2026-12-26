@@ -1,0 +1,13 @@
+route,seasonal_naive,holt_winters,better
+HUB-BKK,0.02,0.0194,Holt-Winters
+HUB-BOM,0.0553,0.0412,Holt-Winters
+HUB-FRA,0.0357,0.0259,Holt-Winters
+HUB-LON,0.0534,0.0257,Holt-Winters
+HUB-MAD,0.095,0.0322,Holt-Winters
+HUB-NBO,0.0467,0.0303,Holt-Winters
+HUB-NYC,0.0327,0.0329,Seasonal naive
+HUB-PAR,0.0489,0.0274,Holt-Winters
+HUB-RIO,0.0309,0.0231,Holt-Winters
+HUB-SAO,0.0972,0.0287,Holt-Winters
+HUB-SIN,0.0563,0.0281,Holt-Winters
+HUB-SYD,0.0458,0.0261,Holt-Winters
